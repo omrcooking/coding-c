@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+out/
+
+# Minecraft runtime
+/run/
+/coding_c/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Staging / Modrinth export helpers
+/.toolchain_stage/
+/modrinth/
+/icon.png

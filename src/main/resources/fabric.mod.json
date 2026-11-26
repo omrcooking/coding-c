@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "coding_c",
+  "version": "${version}",
+  "name": "Coding C",
+  "description": "Client-side ISO C11 compiler, modern Vector-UI IDE, and <minecraft.h> API for Minecraft 26.3 Fabric. Works with zero external compiler installations.",
+  "authors": [
+    "Coding C"
+  ],
+  "license": "MIT",
+  "icon": "assets/coding_c/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.codingc.client.CodingCClientMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

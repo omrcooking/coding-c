@@ -1,0 +1,25 @@
+Coding C — Third-Party Software Notices and Licenses
+====================================================
+
+Coding C itself is licensed under the MIT License (see LICENSE).
+To provide a zero-install, self-contained ISO C11 compiler and sandboxed
+runtime inside the mod JAR, Coding C bundles the following open-source
+components:
+
+1. LLVM / Clang 19.1.0 & LLD (wasm-ld)
+   - Packaged as: assets/coding_c/toolchain/llvm-box.wasm.gz
+   - Upstream: https://llvm.org/ (WASI build via https://github.com/breeze833/clang-wasi)
+   - License: Apache License v2.0 with LLVM Exceptions
+     (https://llvm.org/LICENSE.txt)
+
+2. wasi-libc & LLVM compiler-rt builtins
+   - Packaged as: assets/coding_c/toolchain/c11-sysroot.zip
+   - Upstream: https://github.com/WebAssembly/wasi-libc
+   - License: Apache License v2.0 with LLVM Exceptions, MIT, and BSD-2-Clause
+     (musl libc portions under MIT License)
+
+3. Wasmtime v51.0.0
+   - Packaged as: assets/coding_c/toolchain/wasmtime-*.gz
+   - Upstream: https://github.com/bytecodealliance/wasmtime
+   - License: Apache License v2.0 with LLVM Exceptions
+     (https://github.com/bytecodealliance/wasmtime/blob/main/LICENSE)
